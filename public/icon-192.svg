@@ -1,0 +1,11 @@
+<svg width="192" height="192" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ghana Flag: Red, Yellow, Green horizontal stripes with black star in center -->
+  <!-- Red stripe (top) -->
+  <rect width="192" height="64" fill="#E63946"/>
+  <!-- Yellow stripe (middle) -->
+  <rect y="64" width="192" height="64" fill="#FFD60A"/>
+  <!-- Green stripe (bottom) -->
+  <rect y="128" width="192" height="64" fill="#2D6A4F"/>
+  <!-- Black star in center -->
+  <path d="M96 76 L102 88 L115 88 L105 96 L110 108 L96 98 L82 108 L87 96 L77 88 L90 88 Z" fill="#000000"/>
+</svg>
