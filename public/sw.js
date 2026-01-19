@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ghana-countdown-v1';
+const CACHE_NAME = 'ghana-countdown-v2';
 const urlsToCache = [
   '/',
   '/manifest.json',
